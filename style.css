@@ -1,0 +1,456 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    border: border-box;
+    font-family: arial;
+}
+
+
+#all{
+    height: 500%;
+    width: 100%;
+    background-color:#ECF2FF;
+    align-content: center;
+    justify-content: center;
+    z-index: 20px;
+    overflow-x: hidden;
+}
+
+/* .secondall{
+    height: 94%;
+    width: 100%;
+    margin-left: 10px;
+    margin-right: 690px;
+    border: border-box;
+} */
+#navbar{
+    height: 60px;
+    width: 1300px;
+    background-color: black;
+    position: fixed;
+    border: 2px solid black;
+    margin-top: -9px; 
+    z-index: 10;
+}
+
+.logo{
+    color: orange;
+    font-size: 29px;
+    align-items: center;
+    justify-items: center;
+    margin-left: -3px;
+    margin-top: 19px;
+}
+a{
+    color: white;
+    font-size: 20px;
+    margin-top: 26px;
+    margin-right: 8px;
+    margin-left: 6px;
+}
+.search{
+    height: 29px;
+    width: 294px;
+    font-size:15.5px;
+    margin-left:344px;
+    margin-top: 4px;
+}
+
+button{
+    height: 39px;
+    width: 70px;
+    background-color: orange;
+    font-size: 15.5px;
+    border: 4px solid black;
+    margin-left: -7px;
+    transition-property: all;
+    cursor: pointer;
+}
+button:hover{
+    background-color: blue;
+    color: white;
+}
+
+#mode{
+    font-size: 15px;
+    margin-left:16px;
+    margin-top:-3px;
+    background-color: orange;
+    height: 65px;
+    width: 64.7px;
+    border:1px solid black;
+    font-weight: bolder;
+    transition-property: all;
+}
+#mode:hover{
+    background-color: blue;
+}
+
+#secondNav{
+    height: 22px;
+    width: 100%;
+    background-color: #727D73;
+    position: relative;
+    border: 3px solid gray;
+    margin-top:  0px;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    padding-top: 3.3px;
+    position: fixed;
+    margin-left: -5px;
+    display: flex;
+    cursor: wait;
+}
+
+.summary{
+    margin-left: 6px;
+    color: black;
+}
+.snav{
+    margin-left: 828px;
+    margin-top: -1px;
+    color: black;
+}
+.content{
+   margin-top: 4px;
+}
+
+
+.main{
+    height: 409px;
+    width: 640px;
+    background-color: pink;
+    margin-top: 83px;
+    display: inline-block;
+    margin-left: 10px;
+    border: 1px solid black;
+    background-image: url("head1.jpg");
+    background-size: cover;
+    border: none;
+    box-shadow: 0px 0px 16px rgb(131, 131, 155);
+    cursor: pointer;
+}
+
+.main2{
+    height: 410px;
+    width: 640px;
+    background-color: red;
+    display: inline-block;
+    margin-left: 630px;
+    border: 1px solid black;
+    background-image: url("item11.jpg");
+    background-size: cover;
+    border: none;
+    filter:drop-shadow(0px 0px 12px white);
+    cursor: pointer;
+}
+#flex1Txt{
+    height: 50px;
+    width: 1548px;
+    background-color: red;
+    margin-left: 9px;
+    display: flex;
+    color:black;
+    align-items: center;
+    justify-items: center;
+    background-color: transparent;
+    backdrop-filter: blur("15px");
+border-radius: 100px;
+filter:drop-shadow(0px 0px 12px white);
+}
+.text{
+    height: 40px;
+    width: 420px;
+    font-size: 19px;
+    font-weight: bolder;
+    background-color: black;
+    margin-left: 10px;
+    text-align: center;
+    justify-items: center;
+    padding-top: 13px;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: transparent;
+    backdrop-filter: blur("15px");
+border-radius: 100px;
+
+}
+
+#flex{
+    height: 410px;
+    width: 100%;
+    background-color: red;
+    margin-left: 4px;
+    display: flex;
+    background-color: transparent;
+    backdrop-filter: blur("15px");
+background-size: cover;
+cursor: pointer;
+overflow-x: auto;
+}
+.item{
+    height: 277px;
+    width: 560px;
+    background-color: yellow;
+    margin: 5px;
+    background-color: transparent;
+            backdrop-filter: blur("15px");
+        background-size: cover;
+        filter:drop-shadow(0px 0px 12px white);
+        cursor: pointer;
+  
+}
+
+#flex2Txt{
+    height: 50px;
+    width: 1548px;
+    margin-top: -12px;
+    margin-left: 5px;
+    display: flex;
+    color:black;
+    align-items: center;
+    justify-items: center;
+    background-color: transparent;
+    backdrop-filter: blur("15px");
+border-radius: 100px;
+filter:drop-shadow(0px 0px 12px white);
+}
+.text1{
+    height: 40px;
+    width: 420px;
+    font-size: 19px;
+    font-weight: bolder;
+    background-color: black;
+    margin-left: 10px;
+    text-align: center;
+    justify-items: center;
+    padding-top: 13px;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: transparent;
+    backdrop-filter: blur("15px");
+border-radius: 100px;
+cursor: pointer;
+
+}
+
+#flex2{
+    height: 410px;
+    width: 100%;
+    background-color: red;
+    display: flex;
+    background-color: transparent;
+    backdrop-filter: blur("15px");
+border-radius: 5px;  
+cursor: pointer;
+overflow-x: auto;
+}
+
+
+
+#flex3Txt{
+    height: 50px;
+    width: 1548px;
+    margin-top: -3px;
+    margin-left: 9px;
+    display: flex;
+    color:black;
+    align-items: center;
+    justify-items: center;
+    background-color: transparent;
+    backdrop-filter: blur("15px");
+border-radius: 100px;
+filter:drop-shadow(0px 0px 12px white);
+}
+.text2{
+    height: 40px;
+    width: 650px;
+    font-size: 19px;
+    font-weight: bolder;
+    background-color: black;
+    margin-left: 30px;
+    text-align: center;
+    justify-items: center;
+    padding-top: 13px;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: transparent;
+    backdrop-filter: blur("15px");
+border-radius: 100px;
+}
+.watch{
+    height: 550px;
+    width: 105%;
+    background-color: red;
+    display: flex;
+    background-color: transparent;
+    backdrop-filter: blur("15px");  
+    background-size: cover;
+    align-items: center;
+    justify-items: center;
+    margin-top: -24px;
+    cursor: pointer;
+    overflow-x: auto;
+}
+
+.oneW{
+    height: 290px;
+    width: 745px;
+    margin: 7px;
+    background-color: transparent;
+    background-size: cover;
+    background-color: transparent;
+    backdrop-filter: blur("15px"); 
+    border-radius: 100%; 
+    filter:drop-shadow(0px 0px 12px white);
+    cursor: pointer;
+}
+
+#lastmain{
+    height: 460px;
+    width: 100%;
+    background-color: red;
+    display: flex;
+    margin-top: 20px;
+    background-size: cover;
+    background-color: transparent;
+    backdrop-filter: blur("15px");  
+    filter:drop-shadow(0px 0px 12px white);
+cursor: pointer;
+overflow-x: auto;
+}
+
+.lastB1{
+    height: 240px;
+    width: 400px;
+    background-color: black;
+    margin: 15px;
+    background-size: cover;
+   background-color: transparent;
+    backdrop-filter: blur("15px");  
+    filter:drop-shadow(0px 0px 12px white);
+    cursor: pointer;
+}
+
+#flex4Txt{
+    height: 50px;
+    width: 1548px;
+    background-color: red;
+    margin-top: -16px;
+    font-size: 39px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: -20px;
+    display: flex;
+    color:black;
+    align-items: center;
+    justify-items: center;
+   background-color: transparent;
+    backdrop-filter: blur("15px");
+border-radius: 100px;
+filter:drop-shadow(0px 0px 12px rgb(161, 158, 158));
+}
+#lastmain1{
+    height: 460px;
+    width: 100%;
+    background-color: red;
+    display: flex;
+    margin-top: 20px;
+    background-size: cover;
+    background-color: transparent;
+    backdrop-filter: blur("15px");  
+filter:drop-shadow(0px 0px 12px white);
+cursor: pointer;
+overflow-x: auto;
+}
+
+.lastB1{
+    height: 290px;
+    width: 400px;
+    background-color: black;
+    margin: 15px;
+    background-size: cover;
+    background-color: transparent;
+    backdrop-filter: blur("15px");  
+    filter:drop-shadow(0px 0px 12px white);
+}
+
+
+#newlast{
+    height: 460px;
+    width: 100%;
+    background-color: red;
+    display: flex;
+    margin-top: 20px;
+    background-size: cover;
+    background-color: transparent;
+    backdrop-filter: blur("5px");  
+filter:drop-shadow(0px 0px 12px white);
+cursor: pointer;
+overflow-x: auto;
+}
+
+.newB1{
+    height: 240px;
+    width: 400px;
+    background-color: black;
+    margin: 15px;
+    background-size: cover;
+    background-color: transparent;
+    backdrop-filter: blur("15px");  
+    filter:drop-shadow(0px 0px 5px white);
+    text-shadow: none;
+    text-wrap-style: none;
+}
+
+
+
+
+hr{
+    height: 1px;
+    width:100%;
+    background-color: black;
+    border: -3px black;
+    margin: 40px;
+    margin-left: -8px;
+    overflow-x: auto;
+}
+
+.btnt{
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ .lastbtn{
+    background-color: orange;
+    border-radius: 20px;
+    border: 2px orange;
+    font-size: 12px;
+    height: 22px;
+    width: 199px;
+    margin: 13px;
+    margin-bottom: 5px;
+ }
+ .lastbtn:hover{
+    background-color: blue;
+    Color:white;
+ }
+.btnb{
+    font-size: 11px;
+}
+p{
+    font-weight: bolder;
+    margin: 5px;
+    margin-top: 8px;
+    font-weight: lighter;
+}
+
+.navLS{
+    height: 25px;
+    background-color: #03346E;
+    color: wheat;
+    text-align: center;
+    padding: 9px;
+    font-weight: bolder;
+}
+
+.navL{
+    height: 300px;
+    background-color: #021526;
+    color:white;
+}
